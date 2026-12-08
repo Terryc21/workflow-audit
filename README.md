@@ -145,16 +145,6 @@ catch wrong logic. This covers the gap between them.
 
 ---
 
-## Pairs with ui-path-radar
-
-[ui-path-radar](https://github.com/Terryc21/radar-suite) asks "is there a path to this screen at
-all" — cheaper, structural, catches unreachable screens and broken back buttons. workflow-audit
-asks "can someone finish what they came for" — costlier, deeper, catches dead ends and friction.
-
-Running both is the normal pattern. [Details →](USING.md#pairing-with-ui-path-radar)
-
----
-
 ## Where it stands
 
 **v3.0.3.** Used through real App Store releases on [Stuffolio](https://stuffolio.app)
@@ -174,13 +164,14 @@ before an audit you're relying on.
 
 ## Related skills
 
-[**bug-echo**](https://github.com/Terryc21/bug-echo) — find the same bug elsewhere after a fix ·
-[**bug-prospector**](https://github.com/Terryc21/bug-prospector) — hunt for bugs before a release ·
-[**radar-suite**](https://github.com/Terryc21/radar-suite) — six skills tracing user paths, including ui-path-radar ·
-[**unforget**](https://github.com/Terryc21/unforget) — one file for everything you deferred ·
-[**prompter**](https://github.com/Terryc21/prompter) — rewrite prompts before running them ·
-[**skill-reviewer**](https://github.com/Terryc21/skill-reviewer) — candid reviews of other skills ·
-[**tutorial-creator**](https://github.com/Terryc21/tutorial-creator) — lessons from your own code
+[**bug-echo**](https://github.com/Terryc21/bug-echo): find the same bug elsewhere after a fix ·
+[**bug-prospector**](https://github.com/Terryc21/bug-prospector): hunt for bugs before a release ·
+[**ui-enhancer**](https://github.com/Terryc21/ui-enhancer): screen-by-screen SwiftUI review ·
+[**time-bomb**](https://github.com/Terryc21/time-bomb): Swift code that crashes on aged data ·
+[**unforget**](https://github.com/Terryc21/unforget): one file for everything you deferred ·
+[**prompter**](https://github.com/Terryc21/prompter): rewrite prompts before running them ·
+[**skill-reviewer**](https://github.com/Terryc21/skill-reviewer): candid reviews of other skills ·
+[**tutorial-creator**](https://github.com/Terryc21/tutorial-creator): lessons from your own code
 
 ---
 

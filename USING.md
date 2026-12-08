@@ -12,7 +12,7 @@ for when you want the detail.
 - [The report](#the-report)
 - [Turning findings into a plan](#turning-findings-into-a-plan)
 - [Using it without Claude Code](#using-it-without-claude-code)
-- [Pairing with ui-path-radar](#pairing-with-ui-path-radar)
+- [ui-path-radar, retired](#ui-path-radar-retired)
 
 ---
 
@@ -213,15 +213,9 @@ skills. The prompt above gets you the thinking; Claude Code does the work.
 
 ---
 
-## Pairing with ui-path-radar
+## ui-path-radar, retired
 
-[ui-path-radar](https://github.com/Terryc21/radar-suite) covers nearby ground more cheaply:
-
-|  | ui-path-radar | workflow-audit |
-|---|---|---|
-| **Asks** | Is there a path to this screen at all? | Can someone actually finish what they came for? |
-| **Finds** | Unreachable screens, broken back buttons | Dead ends, traps, friction |
-| **Costs** | Less | More |
-
-Running both is the normal pattern: ui-path-radar finds the structural holes first, workflow-audit
-catches what gets through. They use the same citation format, so the two reports read together.
+workflow-audit used to pair with ui-path-radar, a cheaper structural check that asked whether a
+screen could be reached at all. ui-path-radar was retired in November 2026, and its repo,
+radar-suite, is archived. Run workflow-audit on its own: it discovers the app's entry points and
+traces each flow from them, which covers the ground ui-path-radar did.
