@@ -3,6 +3,9 @@ contact_links:
   - name: Ask a question
     url: https://github.com/Terryc21/workflow-audit/discussions
     about: Start a Discussion thread for questions, ideas, or general feedback.
-  - name: Related project (radar-suite)
-    url: https://github.com/Terryc21/radar-suite
-    about: For deeper audit skills beyond UI workflows, see the radar-suite family.
+  - name: Related project (ui-enhancer)
+    url: https://github.com/Terryc21/ui-enhancer
+    about: For a screen-by-screen SwiftUI design review, see ui-enhancer.
+  - name: Related project (time-bomb)
+    url: https://github.com/Terryc21/time-bomb
+    about: For crashes that only appear once data ages (deletes, caches, migrations), see time-bomb.

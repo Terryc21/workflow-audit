@@ -484,7 +484,7 @@ build_macos    # macOS
 
 ## Categories 12-32 (added v2.5.0)
 
-The following categories were added to align with ui-path-radar's detection coverage. See `agents/layer3-issue-detection.md` Categories 21-32 for full detection patterns.
+The following categories were added to align with the detection coverage of ui-path-radar (since retired). See `agents/layer3-issue-detection.md` Categories 21-32 for full detection patterns.
 
 | #    | Category                    | Sev          | Description                              |
 |------|-----------------------------|--------------|------------------------------------------|

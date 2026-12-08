@@ -235,6 +235,6 @@ After completing the evaluation matrix, write `.workflow-audit/persona-handoff.y
 2. **Evaluation matrix:** Per-workflow ratings across all 4 criteria
 3. **Checks performed:** Full list of issue categories scanned and persona metadata
 
-This file is consumed by ui-path-radar (if installed) to enrich its own Layer 4 scoring. If ui-path-radar is not installed, the file is still written for future use.
+No companion currently reads this file; its former reader, ui-path-radar, was retired in November 2026. It is still written, to keep the schema stable for a future reader.
 
 See the schema definition in SKILL.md "Persona Handoff (Cross-Skill)" section.

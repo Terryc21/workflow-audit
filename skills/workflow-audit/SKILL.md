@@ -1,7 +1,7 @@
 ---
 name: workflow-audit
 description: 'Systematic UI workflow auditing for SwiftUI applications. Discovers entry points, traces user flows, detects dead ends and broken promises, audits data wiring, evaluates from user perspective. Triggers: "workflow audit", "audit flows", "find dead ends", "check navigation".'
-version: 3.0.3
+version: 3.1.1
 author: Terry Nyberg
 license: Apache-2.0
 allowed-tools: [Read, Grep, Glob, Bash, Edit, Write, AskUserQuestion]
@@ -143,10 +143,9 @@ For templates and examples:
 
 Base all findings on current source code only. Do NOT read prior
 workflow-audit reports from `.workflow-audit/` or `.agents/` (they are
-stale). DO read companion handoff YAML from sibling skills (radar-suite,
-ui-path-radar) — they describe the current codebase from a different
-angle, not stale findings. Ignore cached findings from auto-memory or
-previous sessions.
+stale). Do not read leftover handoff YAML from the retired ui-path-radar
+either: it predates the current code (see Cross-Skill Handoff Consumption).
+Ignore cached findings from auto-memory or previous sessions.
 
 ## Session Setup
 
@@ -413,7 +412,7 @@ Optional field suggesting how the planning skill might batch issues:
 
 ## Persona Handoff (Cross-Skill)
 
-After completing Layer 4 (full audit or standalone layer4), write `.workflow-audit/persona-handoff.yaml` for consumption by ui-path-radar (if installed):
+After completing Layer 4 (full audit or standalone layer4), write `.workflow-audit/persona-handoff.yaml` for any companion skill that reads it:
 
 ```yaml
 source: workflow-audit
@@ -457,25 +456,16 @@ checks_performed:
 
 **When to generate:** After Layer 4 completes (full audit or standalone `layer4` invocation). Not generated for individual layer1/layer2/layer3 runs.
 
-**If ui-path-radar is not installed:** The file is still written. It costs nothing and will be consumed if ui-path-radar is installed later.
+**No companion currently reads it.** Its former reader, ui-path-radar, was retired in November 2026. The file is still written: it costs nothing and keeps the schema stable for a future reader.
 
 ---
 
 ## Cross-Skill Handoff Consumption (Optional)
 
-Before starting Layer 3, read companion handoffs (if they exist):
-
-```
-Read .agents/ui-audit/ui-path-radar-handoff.yaml (if exists)
-Read .radar-suite/ui-path-radar-handoff.yaml (if exists)
-```
-
-If found:
-1. Parse `checks_performed.categories_scanned` to see which categories ui-path-radar already checked
-2. Import any CRITICAL/HIGH findings as companion findings -- include in the Issue Rating Table tagged `[via ui-path-radar]`
-3. Still run your own scan independently -- cross-reference, don't skip
-4. For overlapping findings (same file + same category), note "Also flagged by ui-path-radar" instead of reporting as a new finding
-
-If not found: proceed normally. No change to audit behavior.
+No companion currently writes a handoff this skill consumes. workflow-audit used to read
+ui-path-radar's handoff (`.agents/ui-audit/ui-path-radar-handoff.yaml` or
+`.radar-suite/ui-path-radar-handoff.yaml`), but ui-path-radar was retired in November 2026.
+Do not read a leftover copy of either file: it describes an older codebase, and importing
+its findings would report stale issues as current. Run Layer 3 on its own.
 
 </workflow-audit>

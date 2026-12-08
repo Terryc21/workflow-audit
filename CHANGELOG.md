@@ -4,6 +4,16 @@ All notable changes to workflow-audit are documented here.
 
 ---
 
+## 2026-12-07: v3.1.1
+
+- Stop reading `ui-path-radar-handoff.yaml`. ui-path-radar was retired in November 2026, so
+  any copy left in a project predates the current code; Layer 3 now runs on its own.
+- The persona handoff file is still written; the docs no longer name ui-path-radar as its reader.
+- Includes the Category 33 fix that a resolved ground is required (d66c630).
+- `SKILL.md` frontmatter version aligned with the plugin manifests (it read 3.0.3 since v3.1.0).
+
+---
+
 ## 2026-09-21 — v3.1.0
 
 New detection category: **Invisible Control** (#33). A control that is correctly wired
