@@ -147,8 +147,10 @@ catch wrong logic. This covers the gap between them.
 
 ## Where it stands
 
-**v3.0.3.** Used through real App Store releases on [Stuffolio](https://stuffolio.app)
+**v3.1.1.** Used through real App Store releases on [Stuffolio](https://stuffolio.app)
 ([App Store](https://apps.apple.com/app/stuffolio/id6757168677)), a 600-file SwiftUI app.
+As of v3.1.1 it no longer reads leftover `ui-path-radar-handoff.yaml` files, since ui-path-radar is retired
+and any copy in your project predates the current code.
 
 **You'll need** a SwiftUI project and Claude Code — or any AI tool that reads files, since
 [the method works as a plain prompt](USING.md#using-it-without-claude-code) in Cursor, Windsurf,
