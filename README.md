@@ -181,7 +181,7 @@ before an audit you're relying on.
 follow. Type `/workflow-audit`, and it walks your app and writes you a report with file and line
 numbers for everything it found. Nothing to memorise.
 
-**Terry Nyberg**, [Coffee & Code LLC](https://stuffolio.app/). Built while shipping
+**Terry Nyberg**, [Dark Roast Coding LLC](https://darkroastcoding.com/). Built while shipping
 [Stuffolio](https://stuffolio.app) through real App Store submissions. If workflow-audit catches
 a real bug for you, [a coffee](https://buymeacoffee.com/stuffolio) is appreciated — though a note
 about what worked or didn't is worth more.
